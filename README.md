@@ -18,3 +18,11 @@ Grok currently serves as the team's intelligence and coding-backup seat (X intel
 ## Status
 
 Running daily since December 2026: nightly reviews, scheduled compute dispatch with acceptance checks, and a live command-center dashboard tracking agent status, quota, and pending decisions.
+
+## Documentation
+
+- [Architecture](docs/architecture.md) - roles, hub, design principles
+- [Compute Dispatch](docs/compute-dispatch.md) - expiring-quota scheduling
+- [Nightly Review & Grading](docs/review-grading.md) - S/A/B/C/D decision grades
+- [Skill Cards](docs/skill-cards.md) - reusable procedure format
+- [Example: dispatch queue](examples/dispatch_queue.py) - runnable Python demo
